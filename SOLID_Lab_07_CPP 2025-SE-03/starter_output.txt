@@ -1,3 +1,0 @@
-Card payment: 1600
-Saving registration: Zain Software Engineering Seminar
-EMAIL: Registration confirmed
