@@ -1,0 +1,11 @@
+****************************************
+******* Checking wallet payment *******
+****************************************
+Saving registration: Zain Software Engineering Seminar
+EMAIL: Registration confirmed
+
+****** Checking non-refundable ticket ******
+Exception: This ticket cannot be refunded
+
+**** Checking EmailNotifier ****
+Exception: not implemented
